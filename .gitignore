@@ -1,0 +1,4 @@
+# Abaikan folder dependensi Node
+node_modules
+
+# File environment (jika nanti Anda menggunakannya)
